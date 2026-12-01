@@ -11,8 +11,7 @@ st.set_page_config(
     layout="wide"
 )
 
-SHEET_ID = "1axpoBVKAD03J45Hff0DEIthCkzWgh9zkqLG2g2a3UDE"
-CSV_URL = f"https://docs.google.com/spreadsheets/d/{SHEET_ID}/export?format=csv"
+CSV_URL = "papers.csv"
 MODEL_NAME = "gemini-3-flash-preview"
 
 # ==========================================
