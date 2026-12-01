@@ -134,7 +134,6 @@ with tab2:
             st.warning("対象となる論文が0件です。")
         else:
             with st.spinner(f"{len(filtered_df)}報の論文データを横断分析中..."):
-                # 論文データをテキスト化
                 context_list = []
                 for _, r in filtered_df.iterrows():
                     context_list.append(
@@ -164,7 +163,7 @@ with tab2:
                         model=MODEL_NAME,
                         contents=prompt
                     )
-                   st.markdown("### 回答結果")
+                    st.markdown("### 回答結果")
                     st.markdown(response.text)
                 except Exception as e:
                     st.error(f"AI生成中にエラーが発生しました: {e}")
