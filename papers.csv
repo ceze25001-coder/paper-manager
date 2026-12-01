@@ -1,0 +1,13 @@
+"登録日時","タイトル","著者","出版年","ジャーナル","日本語要約（3行）","背景・目的","手法","主な結果・新規性","限界・課題","キーワードタグ","BibTeX","PDFリンク","ファイルID"
+"Tue Dec 01 2026 12:38:30 GMT+0900 (日本標準時)","Efficient operation of atomic frequency comb optical memory using an optical frequency comb in 167Er3+:Y2SiO5","Yasui, S., Inaba, T., Ishizawa, A., Hitachi, K., Omi, H., Matsuura, K., Kaji, R., Tawara, T., Adachi, S., Xu, X., Sanada, H.","2024","Optics Continuum","スペクトルを平坦化した光周波数櫛（OFC）を用いて、167Er3+:Y2SiO5結晶中に高効率な原子周波数櫛（AFC）メモリを構築した。
+従来のパルス列法と比較して、低パワーかつ簡便な手法で、広い帯域幅と高い光学密度を維持したメモリ動作を実現した。
+ゼロ磁場下で4.10%のメモリ効率と30MHzの帯域幅を達成し、タイムビン量子ビットの位相保存も確認した。","量子ネットワーク実現には光量子ビットを効率的に保存・再生する量子メモリが不可欠である。通信波長帯で動作するエルビウム添加結晶は有望な材料だが、従来のAFC作成法（パルス列法）では、広帯域化のために高いピーク強度が必要であり、メモリ効率と帯域幅の両立に課題があった。","「コーム転送（CT）法」を提案。外部変調器（EOM）を用いて生成したEOコームの位相・強度を制御し、スペクトルを平坦化した光周波数櫛をポンプ光として結晶に照射する。これにより、結晶の吸収線に精密なAFC構造を転写し、メモリ動作の最適化を図った。","10ppmという低濃度の167Er3+:YSO結晶を用い、0.5μsの記憶時間で4.10±1.02%の効率と30MHzの帯域幅を達成した。これは従来のパルス列法よりも高い光学密度（OD）を維持でき、より低パワーで動作可能である。また、干渉計測によりタイムビン量子ビットの相対位相が保存されることを実証した。","現状のメモリ効率は結晶の不均一広がりや背景吸収によって制限されている。今後は、磁場印加による超微細準位の寿命延長、ZEFOZ（ゼロ一次ゼーマン）遷移の利用によるスピン波ストレージの実装、共振器QED技術の導入による相互作用の強化などが課題である。","原子周波数櫛 (AFC), 量子メモリ, 光周波数櫛 (OFC), エルビウム添加結晶, 通信波長","@article{Yasui2024,
+  author = {Yasui, Shoichiro and Inaba, Tomohiro and Ishizawa, Atsushi and Hitachi, Kenichi and Omi, Hiroo and Matsuura, Kyuma and Kaji, Reina and Tawara, Takehiko and Adachi, Satoru and Xu, Xuejun and Sanada, Haruki},
+  title = {Efficient operation of atomic frequency comb optical memory using an optical frequency comb in $^{167}$Er$^{3+}$:Y$_2$SiO$_5$},
+  journal = {Optics Continuum},
+  year = {2024},
+  volume = {3},
+  number = {5},
+  pages = {833--843},
+  doi = {10.1364/OPTCON.525926}
+}","https://drive.google.com/file/d/13LJxiFQDwpgoYAHHZ5PHAN9iBTTU_QnG/view?usp=drivesdk","13LJxiFQDwpgoYAHHZ5PHAN9iBTTU_QnG"
