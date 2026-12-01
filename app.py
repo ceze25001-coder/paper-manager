@@ -164,4 +164,29 @@ with tab2:
                         model=MODEL_NAME,
                         contents=prompt
                     )
-                    st.markdown("### 回答結果
+                   st.markdown("### 回答結果")
+                    st.markdown(response.text)
+                except Exception as e:
+                    st.error(f"AI生成中にエラーが発生しました: {e}")
+
+# --- タブ3：BibTeX 一括出力 ---
+with tab3:
+    st.subheader("📝 参考文献リスト（BibTeX）一括出力")
+    st.caption("現在絞り込まれている論文のBibTeXをまとめて出力します。LaTeXの .bib ファイルにそのまま貼り付けられます。")
+
+    selected_titles = st.multiselect(
+        "出力する論文を選択（初期状態は表示中の全論文）",
+        options=filtered_df["タイトル"].tolist(),
+        default=filtered_df["タイトル"].tolist()
+    )
+
+    bib_df = filtered_df[filtered_df["タイトル"].isin(selected_titles)]
+    all_bibtex = "\n\n".join([str(b).strip() for b in bib_df["BibTeX"] if str(b).strip() != ""])
+
+    st.code(all_bibtex, language="bibtex")
+    st.download_button(
+        label="📥 references.bib としてダウンロード",
+        data=all_bibtex,
+        file_name="references.bib",
+        mime="text/plain"
+    )
