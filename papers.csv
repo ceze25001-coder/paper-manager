@@ -57,3 +57,15 @@ SSHや量子情報処理デバイスの設計・最適化に不可欠な、材�
   journal = {arXiv preprint arXiv:2103.04581},
   year = {2021}
 }","https://drive.google.com/file/d/1Tzci6RFOTunmBHtz4BoDfK-FIyfRXDlE/view?usp=drivesdk","1Tzci6RFOTunmBHtz4BoDfK-FIyfRXDlE"
+"Mon Dec 07 2026 13:13:30 GMT+0900 (Japan Standard Time)","Extending Phenomenological Crystal-Field Methods to C1 Point-Group Symmetry: Characterization of the Optically Excited Hyperfine Structure of 167Er3+ : Y2SiO5","Horvath, S. P., Rakonjac, J. V., Chen, Y.-H., Longdell, J. J., Goldner, P., Wells, J.-P. R., Reid, M. F.","2019","Physical Review Letters","C1対称性を持つ167Er3+:Y2SiO5の結晶場計算を、分光データと超微細構造データを用いて高精度に実施した。
+従来のスピンハミルトニアンの限界を克服し、4f電子配置全体の磁気的・超微細構造を予測可能なモデルを構築した。
+1.5μm通信帯の励起状態超微細構造を50MHz以下の精度で再現し、量子情報デバイス設計への有用性を示した。","量子情報処理のホスト材料として重要なY2SiO5中の希土類イオンは、対称性のないC1サイトを占める。従来のスピンハミルトニアン法は特定の電子準位に限定され、励起状態の複雑な超微細構造の予測や解析が困難であるという課題があった。","自由イオン、結晶場、ゼーマン、超微細、四重極相互作用を含む完全なハミルトニアンを使用。サイト選択的分光データ、回転ゼーマンデータ、およびラマンヘテロダイン分光による高精度な超微細分裂データを用いて、結晶場パラメータのフィッティングを行った。","20,000 cm-1までのエネルギー準位と1.5 μm遷移の超微細構造を同時に再現し、50 MHz以下の精度を達成した。これにより、Y2SiO5にドープされた希土類イオンのコヒーレンス特性や遷移強度を系統的に評価する道を開いた。","高精度なフィッティングには膨大な実験データが必要であり、計算負荷も大きい。本研究ではサイト1のみを対象としており、サイト2の解析や他の希土類イオンへの完全な適用は今後の課題である。","Crystal-field theory, Rare-earth ions, Quantum information, Hyperfine structure, Erbium-doped Y2SiO5","@article{Horvath2019,
+  title = {Extending Phenomenological Crystal-Field Methods to {C}_{1} Point-Group Symmetry: Characterization of the Optically Excited Hyperfine Structure of ^{167}{Er}^{3+}:{Y}_{2}{SiO}_{5}},
+  author = {Horvath, S. P. and Rakonjac, J. V. and Chen, Y.-H. and Longdell, J. J. and Goldner, P. and Wells, J.-P. R. and Reid, M. F.},
+  journal = {Physical Review Letters},
+  volume = {123},
+  number = {5},
+  pages = {057401},
+  year = {2019},
+  doi = {10.1103/PhysRevLett.123.057401}
+}","https://drive.google.com/file/d/10jHaiuFg8Zb2Br-DdIqweqWip-oEDp1f/view?usp=drivesdk","10jHaiuFg8Zb2Br-DdIqweqWip-oEDp1f"
